@@ -1,10 +1,10 @@
 # Hi, I'm Charath 👋
 
-I'm a technologist based in Southern California, currently building at [@pfactorio](https://github.com/pfactorio). Most of my time these days goes into LLM-powered developer tooling — agents, evals, and the [Model Context Protocol](https://modelcontextprotocol.io/) — with a growing soft spot for Rust.
+I'm a technologist based in Southern California, and I've been programming since 1982. My first machine was a [Sinclair ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum), and in the years since I've written software on just about everything — from FORTRAN IV and COBOL on punch cards for an IBM System/360 mainframe to more contemporary languages like Java, Python, Go, and Rust.
 
-- 🔭 Currently exploring: agentic systems in Rust and Python (DSPy), and interpretable LLM evaluation
-- 🛠️ Also interested in: legacy modernization (yes, COBOL), developer experience, and editor themes
-- ✍️ I write at [pragmatik.tech](https://pragmatik.tech/)
+These days I'm building **Pragmatik.tech** (link coming soon), and much of my open-source time goes into LLM-powered developer tooling: agents, evals, and the [Model Context Protocol](https://modelcontextprotocol.io/).
+
+Hardware never stopped being fun, either. I'm an embedded systems and IoT enthusiast, and I have a [YouTube series on TinyGo programming for the Raspberry Pi Pico](https://youtube.com/playlist?list=PLITRMvsGGkUQwE4r_5RhggH0R6Vmkh4UC). And when I'm not at a keyboard, I'm often at 3,500 feet — I'm an FAA-certificated flight instructor.
 
 ## Featured projects
 
@@ -21,6 +21,7 @@ I'm a technologist based in Southern California, currently building at [@pfactor
 ![Python](https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?logo=go&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white)
 ![COBOL](https://img.shields.io/badge/COBOL-005CA5)
 
