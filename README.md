@@ -1,5 +1,7 @@
 # Hi, I'm Charath 👋
 
+<img align="right" src="assets/profile.jpg" alt="Charath Ranganathan" width="170" />
+
 I'm a technologist based in Southern California, and I've been programming since 1982. My first machine was a [Sinclair ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum), and in the years since I've written software on just about everything — from FORTRAN IV and COBOL on punch cards for an IBM System/360 mainframe to more contemporary languages like Java, Python, Go, and Rust.
 
 These days I'm building **Pragmatik.tech** (link coming soon), and much of my open-source time goes into LLM-powered developer tooling: agents, evals, and the [Model Context Protocol](https://modelcontextprotocol.io/).
