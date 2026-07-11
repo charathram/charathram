@@ -2,6 +2,15 @@
 
 <img align="right" src="assets/profile.jpg" alt="Charath Ranganathan" width="170" />
 
+<p>
+  <a href="https://github.com/charathram" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"><img src="assets/icons/github.svg" width="28" height="28" alt="GitHub"></picture></a>&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/charath/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linkedin-dark.svg"><img src="assets/icons/linkedin.svg" width="28" height="28" alt="LinkedIn"></picture></a>&nbsp;&nbsp;
+  <a href="https://www.youtube.com/channel/UChxDHx-FThGJscOn3ljTi6A" title="YouTube — Pragmatik.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/youtube-dark.svg"><img src="assets/icons/youtube.svg" width="28" height="28" alt="YouTube"></picture></a>&nbsp;&nbsp;
+  <a href="https://twitter.com/charathram" title="X (Twitter)"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/x-dark.svg"><img src="assets/icons/x.svg" width="28" height="28" alt="X"></picture></a>&nbsp;&nbsp;
+  <a href="https://pragmatik.tech/" title="Pragmatik.tech"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/globe-dark.svg"><img src="assets/icons/globe.svg" width="28" height="28" alt="Pragmatik.tech"></picture></a>&nbsp;&nbsp;
+  <a href="https://pfactor.io/" title="PFactor.io — free flight training resources"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/airplane-dark.svg"><img src="assets/icons/airplane.svg" width="28" height="28" alt="PFactor.io"></picture></a>
+</p>
+
 I'm a technologist and engineering executive based in Southern California. I've been programming since 1982 — my first machine was a [Sinclair ZX Spectrum](https://en.wikipedia.org/wiki/ZX_Spectrum) — and I've shipped software on just about everything since: FORTRAN IV and COBOL on punch cards for an IBM System/360 mainframe, high-concurrency distributed platforms, and modern systems in Java, Python, Go, and Rust.
 
 For the past three decades I've led engineering, product, and program teams — at Sun Microsystems, as VP of Engineering at Playtika, and as CTO of [Crowdbotics](https://crowdbotics.com/), where we built an AI-native legacy-modernization platform (you can watch me demo it on Microsoft's [Sip and Sync with Azure](https://learn.microsoft.com/en-us/shows/sip-and-sync-with-azure/modernizing-your-legacy-applications-with-crowdbotics)). Today I'm co-founder and CTO of [CoreStory](https://corestory.ai/), an AI code-intelligence platform that turns complex legacy codebases into clear, actionable specifications — and I'm building [Pragmatik.tech](https://pragmatik.tech/) into the home for my writing, teaching, and consulting.
@@ -40,11 +49,3 @@ The through-line in all of it is translation: helping business leaders see what 
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=charathram&show_icons=true&theme=github_dark&hide_border=true">
   <img alt="Charath's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=charathram&show_icons=true&hide_border=true">
 </picture>
-
-## Find me elsewhere
-
-- 💼 [LinkedIn](https://www.linkedin.com/in/charath/)
-- ▶️ [YouTube — Pragmatik.tech](https://www.youtube.com/channel/UChxDHx-FThGJscOn3ljTi6A)
-- ✍️ [Pragmatik.tech](https://pragmatik.tech/)
-- ✈️ [PFactor.io](https://pfactor.io/)
-- 🐦 [@charathram on X](https://twitter.com/charathram)
