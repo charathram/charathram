@@ -1,7 +1,5 @@
 # Hi, I'm Charath 👋
 
-<img align="right" src="assets/profile.jpg" alt="Charath Ranganathan" width="170" />
-
 <p>
   <a href="https://github.com/charathram" title="GitHub"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/github-dark.svg"><img src="assets/icons/github.svg" width="28" height="28" alt="GitHub"></picture></a>&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/charath/" title="LinkedIn"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/linkedin-dark.svg"><img src="assets/icons/linkedin.svg" width="28" height="28" alt="LinkedIn"></picture></a>&nbsp;&nbsp;
