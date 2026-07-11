@@ -42,10 +42,3 @@ The through-line in all of it is translation: helping business leaders see what 
 ![Java](https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white)
 ![Bun](https://img.shields.io/badge/Bun-000000?logo=bun&logoColor=white)
 ![COBOL](https://img.shields.io/badge/COBOL-005CA5)
-
-## GitHub stats
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=charathram&show_icons=true&theme=github_dark&hide_border=true">
-  <img alt="Charath's GitHub stats" src="https://github-readme-stats.vercel.app/api?username=charathram&show_icons=true&hide_border=true">
-</picture>
